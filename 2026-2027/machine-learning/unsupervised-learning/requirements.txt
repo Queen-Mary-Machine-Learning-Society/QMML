@@ -1,0 +1,6 @@
+numpy
+matplotlib
+scikit-learn
+pillow # loads the sample photo and writes the animations
+ipykernel # This is for jupyter notebooks
+faiss-cpu # optional: the official e-means (session 1, last section)
